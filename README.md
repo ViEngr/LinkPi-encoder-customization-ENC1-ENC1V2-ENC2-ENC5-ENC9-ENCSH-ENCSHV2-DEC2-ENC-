@@ -4,5 +4,16 @@ Inspire customization ideas for LinkPi models using HI3516, HI3520, HI3521, HI35
 
 Many thank to:
 https://github.com/matiaspl/LinkPi-ENCx
+
 https://github.com/tomaae/Linkpi-Monitor
+
 https://github.com/GodsQuantum/LinkPi-Companion
+
+The list with available firmware can be found here (just add the firmware you need from the list at the end, hit enter and will download automatically):
+
+http://help.linkpi.cn:5735/upgrade/SS524/update/
+
+
+The USB firmware updates can be found here (just replace the date with the newest version):
+
+http://help.linkpi.cn:5735/download/upgrade.html?type=rootfs&date=20260930&chip=SS524&aliase=encshv2
