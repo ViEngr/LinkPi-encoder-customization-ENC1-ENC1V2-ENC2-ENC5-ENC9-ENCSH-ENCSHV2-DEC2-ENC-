@@ -10,7 +10,6 @@ https://github.com/tomaae/Linkpi-Monitor
 https://github.com/GodsQuantum/LinkPi-Companion
 
 The list with available firmware can be found here (just add the firmware you need from the list at the end, hit enter and will download automatically):
-
 http://help.linkpi.cn:5735/upgrade/SS524/update/
 
 
